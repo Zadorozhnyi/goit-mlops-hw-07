@@ -1,0 +1,22 @@
+# Terraform working directories and provider binaries
+**/.terraform/*
+
+# State lives in the S3 backend and can hold secrets
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Variable files may carry account ids or credentials
+*.tfvars
+*.tfvars.json
+
+# CLI config and saved plans
+.terraformrc
+terraform.rc
+*.tfplan
+
+# .terraform.lock.hcl is committed on purpose - it pins provider versions.
